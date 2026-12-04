@@ -1,0 +1,46 @@
+{
+  "orders": [
+    {
+      "id": "order_office",
+      "orderNumber": 1,
+      "title": "Учебный и офисный ПК",
+      "clientName": "Студент Иван",
+      "description": "Нужен тихий, компактный и недорогой компьютер для учёбы, программирования и документов. Главное — уложиться в бюджет 52 000 ₽.",
+      "maxBudget": 52000,
+      "minCpuScore": 45,
+      "minGpuScore": 40,
+      "minRamGb": 16,
+      "minStorageGb": 500,
+      "requireNvme": false,
+      "requireBalanced": false
+    },
+    {
+      "id": "order_gaming",
+      "orderNumber": 2,
+      "title": "Игровой ПК Full HD / 2K",
+      "clientName": "Киберспортсмен Артём",
+      "description": "Соберите сбалансированный игровой ПК с быстрым M.2 SSD и хорошей видеокартой. Бюджет до 115 000 ₽, без перегрева и узких мест.",
+      "maxBudget": 115000,
+      "minCpuScore": 70,
+      "minGpuScore": 72,
+      "minRamGb": 16,
+      "minStorageGb": 1000,
+      "requireNvme": true,
+      "requireBalanced": true
+    },
+    {
+      "id": "order_workstation",
+      "orderNumber": 3,
+      "title": "Рабочая станция для 3D и монтажа",
+      "clientName": "Студия «Кадр»",
+      "description": "Требуется мощная рабочая станция на платформе с DDR5, минимум 32 ГБ ОЗУ, быстрым NVMe и топовыми CPU/GPU для рендеринга. Бюджет до 195 000 ₽.",
+      "maxBudget": 195000,
+      "minCpuScore": 84,
+      "minGpuScore": 85,
+      "minRamGb": 32,
+      "minStorageGb": 1000,
+      "requireNvme": true,
+      "requireBalanced": true
+    }
+  ]
+}
